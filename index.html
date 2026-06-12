@@ -1,0 +1,1144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SRS Fitness Equipment Services | Treadmill & Gym Equipment Repair Hyderabad</title>
+<meta name="description" content="SRS Fitness Equipment Services - Hyderabad's trusted fitness equipment repair & maintenance experts. 16+ years experience. Treadmill repair, massage chair service, gym maintenance. Call +91 9121817575." />
+<meta name="keywords" content="treadmill repair Hyderabad, gym equipment service, massage chair repair, fitness equipment maintenance, SRS Fitness" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<style>
+:root{
+  --black:#071823;
+  --black-2:#0e293b;
+  --black-3:#152f45;
+  --gold:#2dd4bf;
+  --gold-bright:#5eead4;
+  --gold-deep:#0d9488;
+  --steel:#41646d;
+  --grey:#94a3b8;
+  --white:#f8fafc;
+  --radius:6px;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:'Inter',sans-serif;
+  background:var(--black);
+  color:var(--white);
+  overflow-x:hidden;
+}
+h1,h2,h3,h4{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:1px;}
+a{text-decoration:none;color:inherit;}
+img{max-width:100%;display:block;}
+.container{max-width:1200px;margin:0 auto;padding:0 24px;}
+section{padding:90px 0;}
+.section-tag{
+  color:var(--gold);
+  font-family:'Oswald',sans-serif;
+  letter-spacing:4px;
+  font-size:13px;
+  text-transform:uppercase;
+  display:flex;align-items:center;gap:12px;
+  margin-bottom:14px;
+}
+.section-tag::before{content:'';width:30px;height:2px;background:var(--gold);display:block;}
+.section-title{
+  font-size:clamp(28px,4vw,46px);
+  font-weight:700;
+  margin-bottom:18px;
+  line-height:1.15;
+}
+.section-title span{color:var(--gold);}
+.section-sub{
+  color:var(--grey);
+  max-width:620px;
+  font-size:16px;
+  line-height:1.7;
+  margin-bottom:50px;
+}
+.center{text-align:center;margin-left:auto;margin-right:auto;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  padding:16px 32px;
+  font-family:'Oswald',sans-serif;
+  font-weight:600;
+  letter-spacing:1.5px;
+  font-size:14px;
+  text-transform:uppercase;
+  border-radius:var(--radius);
+  transition:all .3s ease;
+  cursor:pointer;
+  border:2px solid transparent;
+}
+.btn-gold{
+  background:linear-gradient(135deg,var(--gold-bright),var(--gold-deep));
+  color:var(--black);
+}
+.btn-gold:hover{
+  transform:translateY(-3px);
+  box-shadow:0 12px 30px rgba(45,212,191,0.35);
+}
+.btn-outline{
+  border-color:var(--gold);
+  color:var(--gold);
+  background:transparent;
+}
+.btn-outline:hover{
+  background:var(--gold);
+  color:var(--black);
+  transform:translateY(-3px);
+}
+
+/* ===== NAVBAR ===== */
+.navbar{
+  position:fixed;top:0;left:0;right:0;
+  z-index:1000;
+  background:rgba(10,10,10,0.85);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(45,212,191,0.15);
+  transition:padding .3s ease;
+}
+.nav-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:16px 24px;
+  max-width:1200px;margin:0 auto;
+}
+.logo{
+  display:flex;align-items:center;gap:12px;
+  font-family:'Oswald',sans-serif;
+  font-weight:700;font-size:20px;letter-spacing:2px;
+}
+.logo-mark{
+  width:46px;height:46px;
+  border:2px solid var(--gold);
+  border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:18px;color:var(--gold);
+  position:relative;
+}
+.logo-mark::after{
+  content:'';
+  position:absolute;inset:-6px;
+  border:1px solid rgba(45,212,191,0.3);
+  border-radius:50%;
+}
+.logo small{display:block;font-family:'Inter',sans-serif;font-size:10px;letter-spacing:3px;color:var(--gold);font-weight:400;text-transform:uppercase;}
+.nav-links{display:flex;gap:34px;align-items:center;}
+.nav-links a{
+  font-family:'Oswald',sans-serif;
+  font-size:13px;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  font-weight:500;
+  color:var(--white);
+  position:relative;
+  padding-bottom:6px;
+  transition:color .25s;
+}
+.nav-links a::after{
+  content:'';position:absolute;left:0;bottom:0;
+  width:0;height:2px;background:var(--gold);
+  transition:width .3s ease;
+}
+.nav-links a:hover{color:var(--gold);}
+.nav-links a:hover::after{width:100%;}
+.nav-call{
+  display:flex;gap:12px;
+}
+.nav-call .btn{padding:11px 22px;font-size:12px;}
+.hamburger{display:none;font-size:24px;color:var(--gold);cursor:pointer;background:none;border:none;}
+
+/* ===== HERO ===== */
+.hero{
+  position:relative;
+  min-height:100vh;
+  display:flex;align-items:center;
+  padding-top:90px;
+  overflow:hidden;
+}
+.hero-bg{
+  position:absolute;inset:0;
+  background:
+    linear-gradient(120deg, rgba(10,10,10,0.92) 30%, rgba(10,10,10,0.55) 70%, rgba(10,10,10,0.85)),
+    url('https://images.unsplash.com/photo-1576678927484-cc907957088c?q=80&w=2000&auto=format&fit=crop') center/cover no-repeat;
+  z-index:0;
+}
+.hero-bg::after{
+  content:'';
+  position:absolute;inset:0;
+  background:radial-gradient(circle at 80% 20%, rgba(45,212,191,0.12), transparent 50%);
+}
+.hero-content{
+  position:relative;z-index:1;
+  max-width:1200px;margin:0 auto;
+  padding:60px 24px;
+  width:100%;
+}
+.hero-eyebrow{
+  color:var(--gold);
+  font-family:'Oswald',sans-serif;
+  letter-spacing:5px;
+  font-size:13px;
+  text-transform:uppercase;
+  margin-bottom:18px;
+  display:flex;align-items:center;gap:14px;
+  animation:fadeUp .8s ease both;
+}
+.hero-eyebrow::before{content:'';width:46px;height:2px;background:var(--gold);}
+.hero h1{
+  font-size:clamp(34px,6vw,68px);
+  line-height:1.08;
+  font-weight:700;
+  max-width:780px;
+  margin-bottom:24px;
+  animation:fadeUp .9s ease .1s both;
+}
+.hero h1 .accent{color:var(--gold);}
+.hero-sub{
+  font-size:clamp(16px,2vw,20px);
+  color:var(--white);
+  font-weight:300;
+  max-width:560px;
+  margin-bottom:8px;
+  animation:fadeUp .9s ease .2s both;
+}
+.hero-tagline{
+  font-family:'Oswald',sans-serif;
+  font-size:15px;
+  letter-spacing:3px;
+  color:var(--gold);
+  text-transform:uppercase;
+  margin-bottom:40px;
+  animation:fadeUp .9s ease .3s both;
+}
+.hero-btns{
+  display:flex;gap:18px;flex-wrap:wrap;
+  animation:fadeUp .9s ease .4s both;
+}
+.hero-stats{
+  display:flex;gap:50px;
+  margin-top:70px;
+  flex-wrap:wrap;
+  animation:fadeUp .9s ease .5s both;
+}
+.hero-stat strong{
+  display:block;
+  font-family:'Oswald',sans-serif;
+  font-size:38px;
+  color:var(--gold);
+  font-weight:700;
+}
+.hero-stat span{
+  font-size:13px;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  color:var(--grey);
+}
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(28px);}
+  to{opacity:1;transform:translateY(0);}
+}
+.scroll-cue{
+  position:absolute;bottom:30px;left:50%;transform:translateX(-50%);
+  z-index:1;
+  color:var(--gold);font-size:22px;
+  animation:bounce 2.2s infinite;
+}
+@keyframes bounce{
+  0%,100%{transform:translate(-50%,0);}
+  50%{transform:translate(-50%,10px);}
+}
+
+/* ===== ABOUT ===== */
+.about{background:var(--black-2);position:relative;}
+.about-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center;
+}
+.about-img-wrap{
+  position:relative;
+}
+.about-img-wrap img{
+  border-radius:var(--radius);
+  width:100%;height:480px;object-fit:cover;
+  border:1px solid rgba(45,212,191,0.2);
+}
+.about-badge{
+  position:absolute;bottom:-30px;left:-30px;
+  background:var(--gold);
+  color:var(--black);
+  padding:24px 30px;
+  border-radius:var(--radius);
+  font-family:'Oswald',sans-serif;
+  box-shadow:0 20px 50px rgba(0,0,0,0.5);
+}
+.about-badge strong{display:block;font-size:42px;font-weight:700;line-height:1;}
+.about-badge span{font-size:12px;letter-spacing:2px;text-transform:uppercase;}
+.about-points{
+  list-style:none;
+  display:grid;gap:18px;
+  margin-top:30px;
+}
+.about-points li{
+  display:flex;align-items:flex-start;gap:14px;
+  font-size:15px;color:var(--grey);line-height:1.6;
+}
+.about-points i{color:var(--gold);font-size:18px;margin-top:3px;}
+.about-points strong{color:var(--white);}
+
+/* ===== SERVICES ===== */
+.services-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:24px;
+}
+.service-card{
+  background:var(--black-3);
+  border:1px solid rgba(255,255,255,0.06);
+  border-radius:var(--radius);
+  padding:36px 28px;
+  transition:all .35s ease;
+  position:relative;
+  overflow:hidden;
+}
+.service-card::before{
+  content:'';
+  position:absolute;top:0;left:0;width:100%;height:3px;
+  background:linear-gradient(90deg,var(--gold-deep),var(--gold-bright));
+  transform:scaleX(0);transform-origin:left;
+  transition:transform .4s ease;
+}
+.service-card:hover{
+  transform:translateY(-8px);
+  border-color:rgba(45,212,191,0.4);
+  background:var(--black-2);
+}
+.service-card:hover::before{transform:scaleX(1);}
+.service-icon{
+  width:60px;height:60px;
+  border-radius:50%;
+  border:1px solid rgba(45,212,191,0.3);
+  display:flex;align-items:center;justify-content:center;
+  font-size:24px;color:var(--gold);
+  margin-bottom:24px;
+  transition:all .35s ease;
+}
+.service-card:hover .service-icon{
+  background:var(--gold);color:var(--black);
+  transform:rotate(-8deg) scale(1.05);
+}
+.service-card h3{font-size:18px;margin-bottom:10px;font-weight:600;letter-spacing:1px;}
+.service-card p{font-size:14px;color:var(--grey);line-height:1.6;}
+
+/* ===== WHY CHOOSE US ===== */
+.why{background:var(--black-2);position:relative;}
+.why-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:30px;
+}
+.why-card{
+  text-align:center;padding:34px 18px;
+  border:1px solid rgba(255,255,255,0.05);
+  border-radius:var(--radius);
+  transition:all .3s ease;
+}
+.why-card:hover{
+  border-color:var(--gold);
+  background:var(--black-3);
+  transform:translateY(-6px);
+}
+.why-card i{font-size:32px;color:var(--gold);margin-bottom:18px;}
+.why-card h4{font-size:15px;letter-spacing:1px;margin-bottom:8px;}
+.why-card p{font-size:13px;color:var(--grey);}
+
+/* ===== HOW WE WORK ===== */
+.process{position:relative;}
+.process-line{
+  position:absolute;top:96px;left:10%;right:10%;
+  height:2px;
+  background:repeating-linear-gradient(90deg,var(--gold) 0,var(--gold) 10px,transparent 10px,transparent 20px);
+  opacity:0.4;
+  display:none;
+}
+.process-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:34px;
+  position:relative;
+}
+.process-step{text-align:center;position:relative;}
+.process-num{
+  width:84px;height:84px;
+  margin:0 auto 24px;
+  border-radius:50%;
+  border:2px solid var(--gold);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Oswald',sans-serif;font-size:30px;font-weight:700;color:var(--gold);
+  background:var(--black);
+  position:relative;z-index:1;
+  transition:all .35s ease;
+}
+.process-step:hover .process-num{
+  background:var(--gold);color:var(--black);
+  transform:scale(1.08);
+}
+.process-step h4{font-size:16px;margin-bottom:10px;letter-spacing:1px;}
+.process-step p{font-size:13px;color:var(--grey);line-height:1.6;}
+
+/* ===== TESTIMONIALS ===== */
+.testimonials{background:var(--black-2);}
+.testi-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:26px;
+}
+.testi-card{
+  background:var(--black-3);
+  border:1px solid rgba(255,255,255,0.06);
+  border-radius:var(--radius);
+  padding:32px;
+  transition:all .3s ease;
+  position:relative;
+}
+.testi-card:hover{
+  border-color:rgba(45,212,191,0.35);
+  transform:translateY(-5px);
+}
+.testi-stars{color:var(--gold);font-size:14px;margin-bottom:16px;}
+.testi-card p{font-size:14px;color:var(--grey);line-height:1.7;margin-bottom:24px;font-style:italic;}
+.testi-author{display:flex;align-items:center;gap:14px;}
+.testi-avatar{
+  width:46px;height:46px;border-radius:50%;
+  background:linear-gradient(135deg,var(--gold-bright),var(--gold-deep));
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Oswald',sans-serif;font-weight:700;color:var(--black);
+}
+.testi-author h5{font-size:14px;letter-spacing:1px;}
+.testi-author span{font-size:12px;color:var(--grey);}
+
+/* ===== SERVICE AREA ===== */
+.area-wrap{
+  display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:center;
+}
+.area-list{
+  display:grid;grid-template-columns:1fr 1fr;gap:16px;
+}
+.area-item{
+  display:flex;align-items:center;gap:12px;
+  padding:16px 20px;
+  background:var(--black-3);
+  border:1px solid rgba(255,255,255,0.06);
+  border-radius:var(--radius);
+  font-family:'Oswald',sans-serif;letter-spacing:1px;font-size:14px;
+  transition:all .3s ease;
+}
+.area-item:hover{
+  border-color:var(--gold);color:var(--gold);
+  transform:translateX(6px);
+}
+.area-item i{color:var(--gold);font-size:16px;}
+.map-frame{
+  border-radius:var(--radius);overflow:hidden;
+  border:1px solid rgba(45,212,191,0.2);
+  height:400px;
+}
+.map-frame iframe{width:100%;height:100%;border:0;filter:grayscale(0.3) invert(0.92) contrast(0.85);}
+
+/* ===== GALLERY ===== */
+.gallery-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  grid-auto-rows:200px;
+  gap:18px;
+}
+.gallery-item{
+  border-radius:var(--radius);
+  overflow:hidden;position:relative;
+}
+.gallery-item img{
+  width:100%;height:100%;object-fit:cover;
+  transition:transform .5s ease, filter .5s ease;
+  filter:grayscale(0.2) brightness(0.85);
+}
+.gallery-item:hover img{transform:scale(1.1);filter:grayscale(0) brightness(1);}
+.gallery-item::after{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(to top, rgba(10,10,10,0.7), transparent 50%);
+}
+.gallery-item span{
+  position:absolute;bottom:14px;left:18px;z-index:2;
+  font-family:'Oswald',sans-serif;letter-spacing:1px;font-size:13px;
+  text-transform:uppercase;color:var(--white);
+}
+.gallery-item.tall{grid-row:span 2;}
+
+/* ===== CONTACT ===== */
+.contact{background:var(--black-2);}
+.contact-grid{
+  display:grid;grid-template-columns:0.9fr 1.1fr;gap:60px;
+}
+.contact-info-card{
+  background:var(--black-3);
+  border:1px solid rgba(45,212,191,0.15);
+  border-radius:var(--radius);
+  padding:40px;
+}
+.contact-row{
+  display:flex;gap:18px;align-items:flex-start;
+  padding:20px 0;
+  border-bottom:1px solid rgba(255,255,255,0.06);
+}
+.contact-row:last-child{border-bottom:none;}
+.contact-row i{
+  width:48px;height:48px;flex-shrink:0;
+  border-radius:50%;border:1px solid var(--gold);
+  display:flex;align-items:center;justify-content:center;
+  color:var(--gold);font-size:18px;
+}
+.contact-row h4{font-size:14px;letter-spacing:2px;color:var(--grey);margin-bottom:6px;font-weight:500;text-transform:uppercase;}
+.contact-row a, .contact-row p{font-size:17px;font-weight:500;}
+.contact-row a:hover{color:var(--gold);}
+.contact-social{display:flex;gap:14px;margin-top:30px;}
+.contact-social a{
+  width:46px;height:46px;border-radius:50%;
+  border:1px solid rgba(255,255,255,0.15);
+  display:flex;align-items:center;justify-content:center;
+  transition:all .3s ease;
+}
+.contact-social a:hover{background:var(--gold);color:var(--black);border-color:var(--gold);}
+
+.form-wrap{
+  background:var(--black-3);
+  border:1px solid rgba(255,255,255,0.06);
+  border-radius:var(--radius);
+  padding:40px;
+}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:20px;}
+.form-group{display:flex;flex-direction:column;gap:8px;}
+.form-group.full{grid-column:1/-1;}
+.form-group label{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--grey);}
+.form-group input, .form-group select, .form-group textarea{
+  background:var(--black-2);
+  border:1px solid rgba(255,255,255,0.1);
+  border-radius:4px;
+  padding:14px 16px;
+  color:var(--white);
+  font-family:'Inter',sans-serif;
+  font-size:14px;
+  outline:none;
+  transition:border-color .3s ease;
+}
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus{
+  border-color:var(--gold);
+}
+.form-group textarea{resize:vertical;min-height:120px;}
+.form-submit{width:100%;border:none;}
+.form-success{
+  background:rgba(45,212,191,0.12);
+  border:1px solid var(--gold);
+  color:var(--gold-bright);
+  padding:14px 18px;border-radius:4px;
+  font-size:14px;margin-bottom:20px;
+  display:none;
+}
+.form-success.show{display:block;animation:fadeUp .5s ease both;}
+
+/* ===== FOOTER ===== */
+.footer{
+  background:var(--black);
+  border-top:1px solid rgba(45,212,191,0.12);
+  padding-top:70px;
+}
+.footer-grid{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:50px;
+  padding-bottom:50px;
+}
+.footer-logo{margin-bottom:18px;}
+.footer-col h4{
+  font-size:14px;letter-spacing:3px;color:var(--gold);
+  margin-bottom:22px;font-weight:600;
+}
+.footer-col p{font-size:14px;color:var(--grey);line-height:1.8;margin-bottom:20px;}
+.footer-links{list-style:none;display:grid;gap:12px;}
+.footer-links a{
+  font-size:14px;color:var(--grey);
+  transition:color .25s ease, padding-left .25s ease;
+  display:inline-block;
+}
+.footer-links a:hover{color:var(--gold);padding-left:6px;}
+.footer-btns{display:flex;flex-direction:column;gap:14px;}
+.footer-btns .btn{justify-content:flex-start;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,0.06);
+  padding:24px 0;
+  display:flex;justify-content:space-between;align-items:center;
+  flex-wrap:wrap;gap:12px;
+  font-size:13px;color:var(--grey);
+}
+.footer-bottom a{color:var(--gold);}
+
+/* ===== FLOATING BUTTONS ===== */
+.float-btns{
+  position:fixed;bottom:26px;right:26px;
+  display:flex;flex-direction:column;gap:14px;
+  z-index:999;
+}
+.float-btn{
+  width:58px;height:58px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:24px;color:#fff;
+  box-shadow:0 8px 24px rgba(0,0,0,0.5);
+  animation:pulse 2.5s infinite;
+  transition:transform .25s ease;
+}
+.float-btn:hover{transform:scale(1.1);}
+.float-whatsapp{background:#25D366;}
+.float-call{background:linear-gradient(135deg,var(--gold-bright),var(--gold-deep));color:var(--black);animation-delay:.4s;}
+@keyframes pulse{
+  0%{box-shadow:0 8px 24px rgba(0,0,0,0.5), 0 0 0 0 rgba(45,212,191,0.4);}
+  70%{box-shadow:0 8px 24px rgba(0,0,0,0.5), 0 0 0 14px rgba(45,212,191,0);}
+  100%{box-shadow:0 8px 24px rgba(0,0,0,0.5), 0 0 0 0 rgba(45,212,191,0);}
+}
+
+/* ===== SCROLL REVEAL ===== */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .8s ease, transform .8s ease;}
+.reveal.in{opacity:1;transform:translateY(0);}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:1024px){
+  .services-grid{grid-template-columns:repeat(2,1fr);}
+  .why-grid{grid-template-columns:repeat(2,1fr);}
+  .process-grid{grid-template-columns:repeat(2,1fr);gap:50px;}
+  .process-line{display:none;}
+  .testi-grid{grid-template-columns:repeat(2,1fr);}
+  .about-grid{grid-template-columns:1fr;gap:40px;}
+  .about-img-wrap img{height:380px;}
+  .area-wrap{grid-template-columns:1fr;}
+  .gallery-grid{grid-template-columns:repeat(3,1fr);}
+  .contact-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:40px;}
+}
+@media(max-width:768px){
+  .nav-links{
+    position:fixed;top:78px;left:0;right:0;
+    background:rgba(10,10,10,0.98);
+    flex-direction:column;
+    padding:30px;gap:24px;
+    transform:translateY(-130%);
+    transition:transform .35s ease;
+    border-bottom:1px solid rgba(45,212,191,0.2);
+  }
+  .nav-links.open{transform:translateY(0);}
+  .nav-call{display:none;}
+  .hamburger{display:block;}
+  .services-grid{grid-template-columns:1fr;}
+  .why-grid{grid-template-columns:1fr 1fr;}
+  .process-grid{grid-template-columns:1fr;}
+  .testi-grid{grid-template-columns:1fr;}
+  .gallery-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px;}
+  .gallery-item.tall{grid-row:span 1;}
+  .form-row{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;gap:36px;}
+  .about-badge{left:0;bottom:-24px;padding:18px 22px;}
+  .about-badge strong{font-size:32px;}
+  .hero-stats{gap:30px;}
+  .hero-stat strong{font-size:28px;}
+  section{padding:60px 0;}
+}
+</style>
+</head>
+<body>
+<div id="root"></div>
+
+<script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+<script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+<script src="https://unpkg.com/@babel/standalone/babel.min.js" crossorigin></script>
+
+<script type="text/babel" data-presets="react">
+const { useState, useEffect, useRef } = React;
+
+/* ---------- DATA ---------- */
+const SERVICES = [
+  { icon:"fa-person-running", title:"Treadmill Repair", desc:"Motor, belt, board & display repair for all major treadmill brands." },
+  { icon:"fa-chair", title:"Massage Chair Service", desc:"Full diagnostics, motor & airbag repair for home and spa massage chairs." },
+  { icon:"fa-bicycle", title:"Exercise Bike Repair", desc:"Resistance, console, pedal & frame issues fixed by trained technicians." },
+  { icon:"fa-dumbbell", title:"Multi Gym Maintenance", desc:"Cable, pulley, weight stack and frame servicing for home multi-gyms." },
+  { icon:"fa-route", title:"Cross Trainer Repair", desc:"Smooth elliptical motion restored — bearings, resistance & display fixes." },
+  { icon:"fa-weight-hanging", title:"Strength Equipment Service", desc:"Bench press, smith machines, racks and plate-loaded equipment care." },
+  { icon:"fa-gears", title:"Spare Parts Replacement", desc:"Genuine, multi-brand spare parts sourced and fitted with warranty." },
+  { icon:"fa-clipboard-check", title:"Preventive Maintenance", desc:"Scheduled servicing plans to extend equipment life & avoid breakdowns." },
+];
+
+const WHY = [
+  { icon:"fa-medal", title:"16+ Years Experience", desc:"Trusted technicians since day one" },
+  { icon:"fa-certificate", title:"Genuine Spare Parts", desc:"100% authentic, warranty backed" },
+  { icon:"fa-layer-group", title:"Multi Brand Support", desc:"All major fitness equipment brands" },
+  { icon:"fa-bolt", title:"Fast & Reliable Service", desc:"Quick response, on-time repairs" },
+  { icon:"fa-house-chimney", title:"Home & Commercial Repairs", desc:"Residential & gym setups covered" },
+  { icon:"fa-map-location-dot", title:"Hyderabad Wide Doorstep", desc:"We come to your location" },
+  { icon:"fa-tags", title:"Affordable Pricing", desc:"Transparent, fair service rates" },
+  { icon:"fa-user-gear", title:"Expert Technicians", desc:"Skilled, trained & verified staff" },
+];
+
+const PROCESS = [
+  { num:"01", title:"Call or WhatsApp", desc:"Reach out and describe your equipment issue to our team.", icon:"fa-phone-volume" },
+  { num:"02", title:"Inspection & Diagnosis", desc:"Our technician inspects the equipment and identifies the fault.", icon:"fa-magnifying-glass" },
+  { num:"03", title:"Repair & Service", desc:"Genuine parts fitted and repair carried out professionally.", icon:"fa-screwdriver-wrench" },
+  { num:"04", title:"Testing & Delivery", desc:"Equipment tested thoroughly before handover for full safety.", icon:"fa-circle-check" },
+];
+
+const TESTIMONIALS = [
+  { name:"Ravi Kumar", role:"Home Gym Owner, Madhapur", text:"My treadmill motor stopped working completely. SRS technician arrived the same day and fixed it perfectly. Excellent and honest service!" },
+  { name:"Priya Sharma", role:"Apartment Gym Manager, Gachibowli", text:"Our community gym multi-station machine was serviced quickly with genuine parts. Very professional team, highly recommend for commercial gyms." },
+  { name:"Mohammed Faisal", role:"Massage Chair Owner, Hitech City", text:"Excellent diagnosis and repair of my massage chair. Subba Rao garu's team is reliable, polite and very knowledgeable. Will call again for AMC." },
+];
+
+const AREAS = ["Hyderabad","Secunderabad","Gachibowli","Kukatpally","Madhapur","Hitech City","Uppal","LB Nagar"];
+
+const GALLERY = [
+  { url:"https://images.unsplash.com/photo-1571902943202-507ec2618e8f?q=80&w=900&auto=format&fit=crop", label:"Treadmill Servicing", tall:true },
+  { url:"https://images.unsplash.com/photo-1652362187795-1ad36cf6e4ed?q=80&w=900&auto=format&fit=crop", label:"Massage Chair Repair" },
+  { url:"https://images.unsplash.com/photo-1583500178690-f7fd8caaedf3?q=80&w=900&auto=format&fit=crop", label:"Spare Parts" },
+  { url:"https://images.unsplash.com/photo-1638536532686-d610adfc8e5c?q=80&w=900&auto=format&fit=crop", label:"Multi Gym Maintenance", tall:true },
+  { url:"https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=900&auto=format&fit=crop", label:"Customer Visit" },
+  { url:"https://images.unsplash.com/photo-1623874514711-0f321325f318?q=80&w=900&auto=format&fit=crop", label:"Strength Equipment" },
+  { url:"https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=900&auto=format&fit=crop", label:"Cross Trainer" },
+  { url:"https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=900&auto=format&fit=crop", label:"Workshop Repair" },
+];
+
+const PHONE = "+919121817575";
+const WA = "https://wa.me/919121817575";
+
+/* ---------- HOOK: Scroll Reveal ---------- */
+function useReveal(){
+  useEffect(()=>{
+    const els = document.querySelectorAll('.reveal');
+    const obs = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{
+        if(e.isIntersecting){ e.target.classList.add('in'); obs.unobserve(e.target); }
+      });
+    },{threshold:0.15});
+    els.forEach(el=>obs.observe(el));
+    return ()=>obs.disconnect();
+  },[]);
+}
+
+/* ---------- NAVBAR ---------- */
+function Navbar(){
+  const [open,setOpen]=useState(false);
+  const links = [
+    {href:"#about",label:"About"},
+    {href:"#services",label:"Services"},
+    {href:"#why",label:"Why Us"},
+    {href:"#gallery",label:"Gallery"},
+    {href:"#testimonials",label:"Reviews"},
+    {href:"#contact",label:"Contact"},
+  ];
+  return (
+    <header className="navbar">
+      <div className="nav-inner">
+        <a href="#home" className="logo">
+          <div className="logo-mark"><i className="fa-solid fa-dumbbell"></i></div>
+          <div>
+            SRS Fitness
+            <small>Equipment Services</small>
+          </div>
+        </a>
+        <nav className={"nav-links"+(open?" open":"")}>
+          {links.map(l=>(
+            <a key={l.href} href={l.href} onClick={()=>setOpen(false)}>{l.label}</a>
+          ))}
+        </nav>
+        <div className="nav-call">
+          <a href={`tel:${PHONE}`} className="btn btn-outline"><i className="fa-solid fa-phone"></i> Call Now</a>
+          <a href={WA} target="_blank" rel="noopener noreferrer" className="btn btn-gold"><i className="fa-brands fa-whatsapp"></i> WhatsApp</a>
+        </div>
+        <button className="hamburger" onClick={()=>setOpen(!open)}>
+          <i className={open ? "fa-solid fa-xmark" : "fa-solid fa-bars"}></i>
+        </button>
+      </div>
+    </header>
+  );
+}
+
+/* ---------- HERO ---------- */
+function Hero(){
+  return (
+    <section id="home" className="hero">
+      <div className="hero-bg"></div>
+      <div className="hero-content">
+        <div className="hero-eyebrow">Hyderabad's Trusted Fitness Equipment Experts</div>
+        <h1>Professional Fitness Equipment <span className="accent">Repair & Maintenance</span> Services</h1>
+        <p className="hero-sub">16+ Years of Trusted Service Across Hyderabad — treadmills, massage chairs, multi-gyms, cross trainers & more, repaired by certified technicians.</p>
+        <div className="hero-tagline">"Your Fitness. Our Responsibility."</div>
+        <div className="hero-btns">
+          <a href={`tel:${PHONE}`} className="btn btn-gold"><i className="fa-solid fa-phone"></i> Call Now</a>
+          <a href={WA} target="_blank" rel="noopener noreferrer" className="btn btn-outline"><i className="fa-brands fa-whatsapp"></i> WhatsApp Now</a>
+        </div>
+        <div className="hero-stats">
+          <div className="hero-stat"><strong>16+</strong><span>Years Experience</span></div>
+          <div className="hero-stat"><strong>5000+</strong><span>Repairs Done</span></div>
+          <div className="hero-stat"><strong>8+</strong><span>Areas Covered</span></div>
+          <div className="hero-stat"><strong>100%</strong><span>Genuine Parts</span></div>
+        </div>
+      </div>
+      <div className="scroll-cue"><i className="fa-solid fa-chevron-down"></i></div>
+    </section>
+  );
+}
+
+/* ---------- ABOUT ---------- */
+function About(){
+  return (
+    <section id="about" className="about">
+      <div className="container about-grid">
+        <div className="reveal about-img-wrap">
+          <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=1200&auto=format&fit=crop" alt="Fitness equipment repair technician at work" />
+          <div className="about-badge">
+            <strong>16+</strong>
+            <span>Years of Trust</span>
+          </div>
+        </div>
+        <div className="reveal">
+          <div className="section-tag">About Us</div>
+          <h2 className="section-title">Hyderabad's Trusted Name In <span>Fitness Equipment Care</span></h2>
+          <p className="section-sub" style={{marginBottom:24}}>
+            SRS Fitness Equipment Services, founded by Subba Rao, has been serving homes, apartments and commercial gyms across Hyderabad for over 16 years. We specialise in the repair, servicing and preventive maintenance of treadmills, massage chairs, exercise bikes, multi-gyms, cross trainers and strength equipment — keeping your fitness journey uninterrupted.
+          </p>
+          <ul className="about-points">
+            <li><i className="fa-solid fa-circle-check"></i><span><strong>Founder-led expertise</strong> — Direct involvement of Subba Rao on every major service.</span></li>
+            <li><i className="fa-solid fa-circle-check"></i><span><strong>Doorstep service</strong> across Hyderabad & Secunderabad for home and commercial gyms.</span></li>
+            <li><i className="fa-solid fa-circle-check"></i><span><strong>Genuine parts & multi-brand support</strong> for all leading fitness equipment brands.</span></li>
+            <li><i className="fa-solid fa-circle-check"></i><span><strong>Transparent pricing</strong> with no hidden charges — quoted before work begins.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/* ---------- SERVICES ---------- */
+function Services(){
+  return (
+    <section id="services">
+      <div className="container">
+        <div className="reveal section-tag center" style={{justifyContent:'center'}}>What We Offer</div>
+        <h2 className="reveal section-title center">Our <span>Repair & Maintenance</span> Services</h2>
+        <p className="reveal section-sub center">From treadmills to massage chairs and full gym setups — we cover every piece of fitness equipment with expert care and genuine parts.</p>
+        <div className="services-grid">
+          {SERVICES.map((s,i)=>(
+            <div key={i} className="service-card reveal" style={{transitionDelay:`${i*0.05}s`}}>
+              <div className="service-icon"><i className={`fa-solid ${s.icon}`}></i></div>
+              <h3>{s.title}</h3>
+              <p>{s.desc}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/* ---------- WHY CHOOSE US ---------- */
+function Why(){
+  return (
+    <section id="why" className="why">
+      <div className="container">
+        <div className="reveal section-tag center" style={{justifyContent:'center'}}>Our Edge</div>
+        <h2 className="reveal section-title center">Why Choose <span>SRS Fitness</span></h2>
+        <p className="reveal section-sub center">Trusted by hundreds of homes and gyms across Hyderabad for honest, expert and reliable equipment care.</p>
+        <div className="why-grid">
+          {WHY.map((w,i)=>(
+            <div key={i} className="why-card reveal" style={{transitionDelay:`${i*0.05}s`}}>
+              <i className={`fa-solid ${w.icon}`}></i>
+              <h4>{w.title}</h4>
+              <p>{w.desc}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/* ---------- HOW WE WORK ---------- */
+function Process(){
+  return (
+    <section id="process" className="process">
+      <div className="container">
+        <div className="reveal section-tag center" style={{justifyContent:'center'}}>Our Process</div>
+        <h2 className="reveal section-title center">How <span>We Work</span></h2>
+        <p className="reveal section-sub center">A simple, transparent 4-step process designed for your convenience.</p>
+        <div className="process-line"></div>
+        <div className="process-grid">
+          {PROCESS.map((p,i)=>(
+            <div key={i} className="process-step reveal" style={{transitionDelay:`${i*0.08}s`}}>
+              <div className="process-num">{p.num}</div>
+              <h4><i className={`fa-solid ${p.icon}`} style={{color:'var(--gold)',marginRight:8}}></i>{p.title}</h4>
+              <p>{p.desc}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/* ---------- TESTIMONIALS ---------- */
+function Testimonials(){
+  return (
+    <section id="testimonials" className="testimonials">
+      <div className="container">
+        <div className="reveal section-tag center" style={{justifyContent:'center'}}>Client Stories</div>
+        <h2 className="reveal section-title center">What Our <span>Customers Say</span></h2>
+        <p className="reveal section-sub center">Real feedback from homeowners and gym managers across Hyderabad.</p>
+        <div className="testi-grid">
+          {TESTIMONIALS.map((t,i)=>(
+            <div key={i} className="testi-card reveal" style={{transitionDelay:`${i*0.07}s`}}>
+              <div className="testi-stars">
+                {[...Array(5)].map((_,j)=><i key={j} className="fa-solid fa-star"></i>)}
+              </div>
+              <p>"{t.text}"</p>
+              <div className="testi-author">
+                <div className="testi-avatar">{t.name.split(' ').map(n=>n[0]).join('')}</div>
+                <div>
+                  <h5>{t.name}</h5>
+                  <span>{t.role}</span>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/* ---------- SERVICE AREA ---------- */
+function ServiceArea(){
+  return (
+    <section id="area">
+      <div className="container area-wrap">
+        <div className="reveal">
+          <div className="section-tag">Coverage</div>
+          <h2 className="section-title">Areas We <span>Serve</span></h2>
+          <p className="section-sub" style={{marginBottom:30}}>
+            We provide doorstep fitness equipment repair and maintenance services across Hyderabad and surrounding areas, for both residential and commercial setups.
+          </p>
+          <div className="area-list">
+            {AREAS.map((a,i)=>(
+              <div key={i} className="area-item"><i className="fa-solid fa-location-dot"></i>{a}</div>
+            ))}
+          </div>
+        </div>
+        <div className="reveal map-frame">
+          <iframe
+            title="SRS Fitness Equipment Services Location Map - Hyderabad"
+            src="https://www.google.com/maps?q=Hyderabad,Telangana,India&output=embed"
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/* ---------- GALLERY ---------- */
+function Gallery(){
+  return (
+    <section id="gallery" className="why">
+      <div className="container">
+        <div className="reveal section-tag center" style={{justifyContent:'center'}}>Our Work</div>
+        <h2 className="reveal section-title center">Service <span>Gallery</span></h2>
+        <p className="reveal section-sub center">A glimpse of our repair work, servicing process and customer interactions.</p>
+        <div className="gallery-grid">
+          {GALLERY.map((g,i)=>(
+            <div key={i} className={"gallery-item reveal"+(g.tall?" tall":"")} style={{transitionDelay:`${i*0.04}s`}}>
+              <img src={g.url} alt={g.label} loading="lazy" />
+              <span>{g.label}</span>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/* ---------- CONTACT ---------- */
+function Contact(){
+  const [form,setForm] = useState({name:'',phone:'',service:'',message:''});
+  const [submitted,setSubmitted] = useState(false);
+
+  const handleChange = (e)=> setForm({...form,[e.target.name]:e.target.value});
+
+  const handleSubmit = (e)=>{
+    e.preventDefault();
+    const text = `Hello SRS Fitness, I'm ${form.name} (${form.phone}). I need help with: ${form.service}. ${form.message}`;
+    setSubmitted(true);
+    setTimeout(()=>{
+      window.open(`${WA}?text=${encodeURIComponent(text)}`, '_blank');
+    }, 600);
+  };
+
+  return (
+    <section id="contact" className="contact">
+      <div className="container">
+        <div className="reveal section-tag center" style={{justifyContent:'center'}}>Get In Touch</div>
+        <h2 className="reveal section-title center">Contact <span>SRS Fitness</span></h2>
+        <p className="reveal section-sub center">Need a repair or service? Call, WhatsApp, or send us your details — we'll get back to you quickly.</p>
+        <div className="contact-grid">
+          <div className="reveal contact-info-card">
+            <div className="contact-row">
+              <i className="fa-solid fa-phone"></i>
+              <div><h4>Call Us</h4><a href={`tel:${PHONE}`}>{PHONE}</a></div>
+            </div>
+            <div className="contact-row">
+              <i className="fa-brands fa-whatsapp"></i>
+              <div><h4>WhatsApp</h4><a href={WA} target="_blank" rel="noopener noreferrer">{PHONE}</a></div>
+            </div>
+            <div className="contact-row">
+              <i className="fa-solid fa-location-dot"></i>
+              <div><h4>Location</h4><p>Hyderabad, Telangana, India</p></div>
+            </div>
+            <div className="contact-row">
+              <i className="fa-solid fa-clock"></i>
+              <div><h4>Working Hours</h4><p>Mon – Sun: 9:00 AM – 8:00 PM</p></div>
+            </div>
+            <div className="contact-social">
+              <a href={`tel:${PHONE}`}><i className="fa-solid fa-phone"></i></a>
+              <a href={WA} target="_blank" rel="noopener noreferrer"><i className="fa-brands fa-whatsapp"></i></a>
+              <a href="#"><i className="fa-brands fa-facebook-f"></i></a>
+              <a href="#"><i className="fa-brands fa-instagram"></i></a>
+            </div>
+          </div>
+
+          <div className="reveal form-wrap">
+            <div className={"form-success"+(submitted?" show":"")}>
+              <i className="fa-solid fa-circle-check"></i> Thanks! Opening WhatsApp to send your details to our team...
+            </div>
+            <form onSubmit={handleSubmit}>
+              <div className="form-row">
+                <div className="form-group">
+                  <label>Your Name</label>
+                  <input type="text" name="name" required value={form.name} onChange={handleChange} placeholder="Enter your name" />
+                </div>
+                <div className="form-group">
+                  <label>Phone Number</label>
+                  <input type="tel" name="phone" required value={form.phone} onChange={handleChange} placeholder="Enter phone number" />
+                </div>
+              </div>
+              <div className="form-row">
+                <div className="form-group full">
+                  <label>Service Required</label>
+                  <select name="service" required value={form.service} onChange={handleChange}>
+                    <option value="">Select a service</option>
+                    {SERVICES.map((s,i)=><option key={i} value={s.title}>{s.title}</option>)}
+                    <option value="Other">Other</option>
+                  </select>
+                </div>
+              </div>
+              <div className="form-row">
+                <div className="form-group full">
+                  <label>Message</label>
+                  <textarea name="message" value={form.message} onChange={handleChange} placeholder="Describe the issue with your equipment..."></textarea>
+                </div>
+              </div>
+              <button type="submit" className="btn btn-gold form-submit"><i className="fa-solid fa-paper-plane"></i> Send via WhatsApp</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/* ---------- FOOTER ---------- */
+function Footer(){
+  const year = new Date().getFullYear();
+  return (
+    <footer className="footer">
+      <div className="container footer-grid">
+        <div className="footer-col">
+          <a href="#home" className="logo footer-logo">
+            <div className="logo-mark"><i className="fa-solid fa-dumbbell"></i></div>
+            <div>SRS Fitness<small>Equipment Services</small></div>
+          </a>
+          <p>Hyderabad's trusted fitness equipment repair & maintenance partner — 16+ years of dedicated service for homes and commercial gyms.</p>
+          <div className="footer-btns">
+            <a href={WA} target="_blank" rel="noopener noreferrer" className="btn btn-gold"><i className="fa-brands fa-whatsapp"></i> WhatsApp Us</a>
+            <a href={`tel:${PHONE}`} className="btn btn-outline"><i className="fa-solid fa-phone"></i> Call Now</a>
+          </div>
+        </div>
+        <div className="footer-col">
+          <h4>Quick Links</h4>
+          <ul className="footer-links">
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#why">Why Choose Us</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div className="footer-col">
+          <h4>Services</h4>
+          <ul className="footer-links">
+            {SERVICES.slice(0,6).map((s,i)=><li key={i}><a href="#services">{s.title}</a></li>)}
+          </ul>
+        </div>
+        <div className="footer-col">
+          <h4>Contact Info</h4>
+          <ul className="footer-links">
+            <li><i className="fa-solid fa-phone" style={{color:'var(--gold)',marginRight:8}}></i><a href={`tel:${PHONE}`}>{PHONE}</a></li>
+            <li><i className="fa-brands fa-whatsapp" style={{color:'var(--gold)',marginRight:8}}></i><a href={WA} target="_blank" rel="noopener noreferrer">{PHONE}</a></li>
+            <li><i className="fa-solid fa-location-dot" style={{color:'var(--gold)',marginRight:8}}></i>Hyderabad, India</li>
+            <li><i className="fa-solid fa-user" style={{color:'var(--gold)',marginRight:8}}></i>Founder: Subba Rao</li>
+          </ul>
+        </div>
+      </div>
+      <div className="container footer-bottom">
+        <span>&copy; {year} SRS Fitness Equipment Services. All rights reserved.</span>
+        <span>Designed with <i className="fa-solid fa-heart" style={{color:'var(--gold)'}}></i> for fitness enthusiasts in Hyderabad</span>
+      </div>
+    </footer>
+  );
+}
+
+/* ---------- FLOATING BUTTONS ---------- */
+function FloatingButtons(){
+  return (
+    <div className="float-btns">
+      <a href={WA} target="_blank" rel="noopener noreferrer" className="float-btn float-whatsapp" aria-label="WhatsApp Us">
+        <i className="fa-brands fa-whatsapp"></i>
+      </a>
+      <a href={`tel:${PHONE}`} className="float-btn float-call" aria-label="Call Us">
+        <i className="fa-solid fa-phone"></i>
+      </a>
+    </div>
+  );
+}
+
+/* ---------- APP ---------- */
+function App(){
+  useReveal();
+  return (
+    <React.Fragment>
+      <Navbar/>
+      <Hero/>
+      <About/>
+      <Services/>
+      <Why/>
+      <Process/>
+      <Testimonials/>
+      <ServiceArea/>
+      <Gallery/>
+      <Contact/>
+      <Footer/>
+      <FloatingButtons/>
+    </React.Fragment>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById('root')).render(<App/>);
+</script>
+</body>
+</html>
