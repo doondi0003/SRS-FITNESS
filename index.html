@@ -764,23 +764,118 @@ function Hero(){
   return (
     <section id="home" className="hero">
       <div className="hero-bg"></div>
+
       <div className="hero-content">
-        <div className="hero-eyebrow">Hyderabad's Trusted Fitness Equipment Experts</div>
-        <h1>Professional Fitness Equipment <span className="accent">Repair & Maintenance</span> Services</h1>
-        <p className="hero-sub">16+ Years of Trusted Service Across Hyderabad — treadmills, massage chairs, multi-gyms, cross trainers & more, repaired by certified technicians.</p>
-        <div className="hero-tagline">"Your Fitness. Our Responsibility."</div>
-        <div className="hero-btns">
-          <a href={`tel:${PHONE}`} className="btn btn-gold"><i className="fa-solid fa-phone"></i> Call Now</a>
-          <a href={WA} target="_blank" rel="noopener noreferrer" className="btn btn-outline"><i className="fa-brands fa-whatsapp"></i> WhatsApp Now</a>
+        <div className="hero-eyebrow">
+          Hyderabad's Trusted Fitness Equipment Experts
         </div>
+
+        <h1>
+          Professional Fitness Equipment{" "}
+          <span className="accent">Repair & Maintenance</span> Services
+        </h1>
+
+        <p className="hero-sub">
+          16+ Years of Trusted Service Across Hyderabad — treadmills,
+          massage chairs, multi-gyms, cross trainers & more, repaired by
+          certified technicians.
+        </p>
+
+        <div className="hero-tagline">
+          "Your Fitness. Our Responsibility."
+        </div>
+
+        {/* Priority Services */}
+        <div
+          style={{
+            margin: "25px 0 35px",
+            padding: "20px",
+            background: "rgba(45,212,191,0.08)",
+            borderLeft: "4px solid var(--gold)",
+            borderRadius: "6px",
+            maxWidth: "750px",
+          }}
+        >
+          <h3
+            style={{
+              color: "var(--gold)",
+              marginBottom: "12px",
+              fontSize: "22px",
+              fontFamily: "'Oswald', sans-serif",
+              letterSpacing: "1px",
+              textTransform: "uppercase",
+            }}
+          >
+            Priority Services
+          </h3>
+
+          <ol
+            style={{
+              paddingLeft: "25px",
+              lineHeight: "2",
+              color: "var(--white)",
+              fontSize: "16px",
+              fontWeight: "500",
+            }}
+          >
+            <li>Treadmills</li>
+            <li>Massage Chairs</li>
+            <li>
+              All Types of Fitness & Gym Equipment Repair and Services Available
+            </li>
+            <li>Apartment Gym Maintenance (AMC)</li>
+            <li>
+              Imported & Online Equipment Assembling, Dismantling and Shifting
+              Available
+            </li>
+            <li>
+              One Stop Solution for All Your Fitness Equipment Repair and
+              Services
+            </li>
+          </ol>
+        </div>
+
+        <div className="hero-btns">
+          <a href={`tel:${PHONE}`} className="btn btn-gold">
+            <i className="fa-solid fa-phone"></i> Call Now
+          </a>
+
+          <a
+            href={WA}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn btn-outline"
+          >
+            <i className="fa-brands fa-whatsapp"></i> WhatsApp Now
+          </a>
+        </div>
+
         <div className="hero-stats">
-          <div className="hero-stat"><strong>16+</strong><span>Years Experience</span></div>
-          <div className="hero-stat"><strong>5000+</strong><span>Repairs Done</span></div>
-          <div className="hero-stat"><strong>8+</strong><span>Areas Covered</span></div>
-          <div className="hero-stat"><strong>100%</strong><span>Genuine Parts</span></div>
+          <div className="hero-stat">
+            <strong>16+</strong>
+            <span>Years Experience</span>
+          </div>
+
+          <div className="hero-stat">
+            <strong>5000+</strong>
+            <span>Repairs Done</span>
+          </div>
+
+          <div className="hero-stat">
+            <strong>8+</strong>
+            <span>Areas Covered</span>
+          </div>
+
+          <div className="hero-stat">
+            <strong>100%</strong>
+            <span>Genuine Parts</span>
+          </div>
         </div>
       </div>
-      <div className="scroll-cue"><i className="fa-solid fa-chevron-down"></i></div>
+
+      <div className="scroll-cue">
+        <i className="fa-solid fa-chevron-down"></i>
+      </div>
     </section>
   );
 }
@@ -832,6 +927,27 @@ function Services(){
             </div>
           ))}
         </div>
+      </div>
+    </section>
+  );
+}
+
+/* ---------- PRIORITY LIST ---------- */
+function PriorityList(){
+  return (
+    <section id="priority">
+      <div className="container">
+        <div className="reveal section-tag center" style={{justifyContent:'center'}}>Priority Services</div>
+        <h2 className="reveal section-title center">Our <span>Priority</span> — Fast & Focused</h2>
+        <p className="reveal section-sub center">We prioritise critical equipment to keep your fitness routine uninterrupted.</p>
+        <ol className="reveal" style={{textAlign:'left',maxWidth:820,margin:'20px auto',lineHeight:1.8,fontSize:16}}>
+          <li><strong>1. Treadmill Repairs:</strong> Rapid motor, belt, electronics and console fixes to get you running safely again.</li>
+          <li><strong>2. Massage Chair Service:</strong> Complete diagnostics & repair — motors, airbags and controls restored for comfort.</li>
+          <li><strong>3. All Types of Fitness & Gym Equipment:</strong> Repair and servicing for exercise bikes, cross trainers, multi-gyms and strength machines — multi-brand expertise.</li>
+          <li><strong>4. Apartment Gym Maintenance (AMC):</strong> Tailored preventive maintenance plans for apartment complexes and commercial gyms.</li>
+          <li><strong>5. Imported & Online Equipment Handling:</strong> Professional assembly, dismantling and secure shifting for imported or online-purchased machines.</li>
+          <li><strong>6. One-Stop Solution:</strong> End-to-end support — diagnosis, genuine parts, repairs, AMC and relocation services.</li>
+        </ol>
       </div>
     </section>
   );
@@ -1126,6 +1242,7 @@ function App(){
       <Hero/>
       <About/>
       <Services/>
+      <PriorityList/>
       <Why/>
       <Process/>
       <Testimonials/>
